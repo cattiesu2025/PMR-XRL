@@ -1,0 +1,56 @@
+{
+  "easy_clear_cues": {
+    "task_length": 4,
+    "max_steps": 12,
+    "cue_noise": 0.05,
+    "risk_level": "low",
+    "preference_mix": "balanced",
+    "hidden_state_volatility": false,
+    "perception_window": 3
+  },
+  "noisy_cues": {
+    "task_length": 4,
+    "max_steps": 12,
+    "cue_noise": 0.35,
+    "risk_level": "low",
+    "preference_mix": "balanced",
+    "hidden_state_volatility": false,
+    "perception_window": 3
+  },
+  "autonomy_heavy": {
+    "task_length": 4,
+    "max_steps": 12,
+    "cue_noise": 0.15,
+    "risk_level": "low",
+    "preference_mix": "autonomy_heavy",
+    "hidden_state_volatility": false,
+    "perception_window": 3
+  },
+  "help_seeking": {
+    "task_length": 4,
+    "max_steps": 12,
+    "cue_noise": 0.15,
+    "risk_level": "low",
+    "preference_mix": "help_seeking",
+    "hidden_state_volatility": false,
+    "perception_window": 3
+  },
+  "high_risk": {
+    "task_length": 4,
+    "max_steps": 12,
+    "cue_noise": 0.15,
+    "risk_level": "high",
+    "preference_mix": "balanced",
+    "hidden_state_volatility": false,
+    "perception_window": 3
+  },
+  "history_dependent": {
+    "task_length": 5,
+    "max_steps": 15,
+    "cue_noise": 0.25,
+    "risk_level": "low",
+    "preference_mix": "balanced",
+    "hidden_state_volatility": true,
+    "perception_window": 5
+  }
+}
